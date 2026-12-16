@@ -1,0 +1,7 @@
+cmake-build-*/
+build/
+/laba4
+/go/laba4
+.idea/
+.DS_Store
+*.docx
